@@ -19,3 +19,14 @@
 - Consulter niveaux pratique habitudes de autre (HabitTrainer)
 - L'article donne des conseils sur la façon d'acquérir de bonnes habitudes (tous le monde)
 - filtrer les habitudes selon les étiquette (HabitTrainer)
+
+## Acteurs (rôles)
+- Visiteur: un future utilisateur (prospect) qui n'a pas créer un compte
+- Anonyme: un utilisateur qui enregistrer qui n'est pas encore authentifier 
+- Membre (HabitTrainer): un utilisateur qui est authentifier et créer des habitudes à suivi
+
+## Divers
+- Persona: Utilisateur idéal avec son identité, culture, objectif ( entrer dans le site pour faire quoi) et frustrations
+- Benchmark, 
+- Gestion Project
+- A partir le moment ou des fonctionnalité sont détaillées: maquettage, charte graphique (colleurs, iconographie, polices)
