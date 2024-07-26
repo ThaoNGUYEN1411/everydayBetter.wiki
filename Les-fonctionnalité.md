@@ -52,8 +52,10 @@ Son emploi du temps chargé rend difficile l'organisation d'un apprentissage ré
 - Recommandation médicale : Son médecin lui a conseillé de faire du sport au moins trois fois par semaine
 
 **Besoin :**
+
 Organiser son temps : Difficulté à trouver du temps pour faire du sport après une longue journée de travail et avec trois enfants à la maison
 Motivation : Avoir des rappels pour l'encourager à faire du sport régulièrement
+
 **Fonctionnalités nécessaires :**
 
 - Rappels quotidiens : Notifications chaque jour à 12h pour l'inciter à faire du sport, avec un message motivant tel que "Arrête de travailler, mets tes chaussures et va à la salle de sport"
