@@ -26,9 +26,10 @@
 - Membre (HabitTrainer): un utilisateur qui est authentifier et créer des habitudes à suivi
 ## Personna
 ### Personna 1: Julia
-- **Âge** : 26 ans
-- **Profession** : Alternante dans le domaine de l'IT
-- **Niveau d'expérience** : Débutante dans le métier, en reconversion professionnelle
+- Âge : 26 ans
+- Profession : Alternante dans le domaine de l'IT
+- Niveau d'expérience : Débutante dans le métier, en reconversion professionnelle
+
 **Context**
 	Elle passe trois semaines en entreprise et une semaine en formation. Julia a besoin d'améliorer son anglais, mais elle est nouvelle dans ce métier et en reconversion professionnelle. Elle doit apprendre beaucoup de choses en même temps, comme un nouveau langage de programmation et gérer des projets compliqués.
 Son emploi du temps chargé rend difficile l'organisation d'un apprentissage régulier de l'anglais. Bien qu'elle essaie d'étudier dans le weekend, elle trouve que ses progrès sont lents.
@@ -39,6 +40,24 @@ Son emploi du temps chargé rend difficile l'organisation d'un apprentissage ré
 
 - Rappels quotidiens : Notification pour étudier l'anglais pendant au moins 30 minutes par jour
 - Suivi des progrès habitudes : Fonctionnalité permettant de suivre et visualiser ses régulièrement à apprendre anglais
+### Personna 2 :  Antoine
+- Âge : 42 ans
+- État civil : Marié, père de trois enfants
+- Profession : Ingénieur
+
+**Contexte :**
+
+- Environnement de travail : Travaille dans un bureau, devant un ordinateur toute la journée
+- Problème de santé : Manque d'exercice physique
+- Recommandation médicale : Son médecin lui a conseillé de faire du sport au moins trois fois par semaine
+
+**Besoin :**
+Organiser son temps : Difficulté à trouver du temps pour faire du sport après une longue journée de travail et avec trois enfants à la maison
+Motivation : Avoir des rappels pour l'encourager à faire du sport régulièrement
+**Fonctionnalités nécessaires :**
+
+- Rappels quotidiens : Notifications chaque jour à 12h pour l'inciter à faire du sport, avec un message motivant tel que "Arrête de travailler, mets tes chaussures et va à la salle de sport"
+- Planification flexible : Outils pour organiser ses séances de sport en fonction de son emploi du temps chargé
 
 
 
