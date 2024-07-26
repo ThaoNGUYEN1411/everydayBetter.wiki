@@ -11,3 +11,11 @@
 - Ajouter un habitues a été noter (oui ou non) par jour (HabitTrainer)
 - Consulter des habitues par une semaine (HabitTrainer)
 - Modifier un habitues a été noter (HabitTrainer)
+- Intégration de notifications et d'alarme pour des rappels(HabitTrainer)
+
+- Consulter Graphiques et statistiques sur les progrès (HabitTrainer)
+- Export les Graphiques et statistiques sur les progrès en excel, pdf (HabitTrainer)
+- Système de récompenses pour les habitudes respectées. Exemple: ajouter point force ou autre chose, suivi le série vert plus long pour obtenir un niveaux plus haut (HabitTrainer)
+- Consulter niveaux pratique habitudes de autre (HabitTrainer)
+- L'article donne des conseils sur la façon d'acquérir de bonnes habitudes (tous le monde)
+- filtrer les habitudes selon les étiquette (HabitTrainer)
