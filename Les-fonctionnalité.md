@@ -31,13 +31,17 @@
 - **Niveau d'expérience** : Débutante dans le métier, en reconversion professionnelle
 **Context**
 	Elle passe trois semaines en entreprise et une semaine en formation. Julia a besoin d'améliorer son anglais, mais elle est nouvelle dans ce métier et en reconversion professionnelle. Elle doit apprendre beaucoup de choses en même temps, comme un nouveau langage de programmation et gérer des projets compliqués.
-
 Son emploi du temps chargé rend difficile l'organisation d'un apprentissage régulier de l'anglais. Bien qu'elle essaie d'étudier dans le weekend, elle trouve que ses progrès sont lents.
+
 **Besoin :** Julia a besoin d'une application qui lui rappelle d'étudier l'anglais pendant au moins 30 minutes par jour et qui lui permette de suivre ses progrès. Cela l'aiderait à mieux organiser son apprentissage et à rester motivée.
+
 **Fonctionnalités nécessaires :**
 
-- **Rappels quotidiens** : Notification pour étudier l'anglais pendant au moins 30 minutes par jour
-- **Suivi des progrès habitudes** : Fonctionnalité permettant de suivre et visualiser ses régulièrement à apprendre anglais
+- Rappels quotidiens : Notification pour étudier l'anglais pendant au moins 30 minutes par jour
+- Suivi des progrès habitudes : Fonctionnalité permettant de suivre et visualiser ses régulièrement à apprendre anglais
+
+
+
 ## Divers
 - Persona: Utilisateur idéal avec son identité, culture, objectif ( entrer dans le site pour faire quoi) et frustrations
 - Benchmark, 
