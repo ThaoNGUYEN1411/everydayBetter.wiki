@@ -32,3 +32,5 @@ Ces couleurs peuvent être utilisées dans l'interface utilisateur (boutons, fon
 ## Typographie
 
 ## Choix de logo
+![image](https://github.com/user-attachments/assets/1deef06e-bb67-48e9-822a-9cab36bb15d8)
+
