@@ -34,3 +34,5 @@ Ces couleurs peuvent être utilisées dans l'interface utilisateur (boutons, fon
 ## Choix de logo
 ![image](https://github.com/user-attachments/assets/1deef06e-bb67-48e9-822a-9cab36bb15d8)
 
+(todo: https://www.freepik.com/photo-editor/new-artboard?photo=https%3A%2F%2Fdownloadscdn6.freepik.com%2F107791%2F16%2F15691.jpg%3Ffilename%3Dcalendar-with-checklist-date-schedule-3d-icon.jpg%26token%3Dexp%3D1724081341%7Ehmac%3De9397c8212be0ae8c4748764d05d6296&from_view=detail&id=33062239)
+
