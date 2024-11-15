@@ -10,3 +10,15 @@
 
 
 ## MPD
+```
+CREATE TABLE t_habits(
+	id_habit INT GENERATED ALWAYS AS IDENTITY,
+	habit_name VARCHAR(200)NOT NULL,
+	description VARCHAR(2000),
+	is_positive boolean NOT NULL,	
+	reset_counter VARCHAR NOT NULL,
+	label_name VARCHAR(200),
+	CONSTRAINT t_habits_pkey PRIMARY KEY(id_habit),
+	CONSTRAINT t_habit_ukey UNIQUE (habit_name)
+);
+```
