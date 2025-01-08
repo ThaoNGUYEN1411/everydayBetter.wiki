@@ -1,12 +1,13 @@
 ## Dictionnaire des données
 ## MCD
-![image](https://github.com/user-attachments/assets/8c4d6f04-4062-467a-adf2-67f5a0ca89ca)
+
+![Capture d'écran 2025-01-03 004422](https://github.com/user-attachments/assets/cf51cbc3-e652-4336-a5b7-400b3be52422)
 
 
 
 ## MLD
 
-![image](https://github.com/user-attachments/assets/af82c7aa-9fd1-4f0c-88d1-e87fa7804ce8)
+![Capture d'écran 2025-01-03 004411](https://github.com/user-attachments/assets/71ffe53f-b927-4203-9561-5dc4cc463885)
 
 
 ## MPD
