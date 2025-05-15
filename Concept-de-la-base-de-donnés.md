@@ -9,14 +9,7 @@ Retrouvez toute la documentation sur la conception du projet ici.
 
 
 ## MPD
-```
-DROP TABLE IF EXISTS t_tracking_record;
-DROP TABLE IF EXISTS t_activities_categories;
-DROP TABLE IF EXISTS t_activities;
-DROP TABLE IF EXISTS t_users_roles;
-DROP TABLE IF EXISTS t_users;
-DROP TABLE IF EXISTS t_categories;
-DROP TABLE IF EXISTS t_roles;
+```sql
 
 CREATE TABLE t_categories(
 	id INT GENERATED ALWAYS AS IDENTITY,
