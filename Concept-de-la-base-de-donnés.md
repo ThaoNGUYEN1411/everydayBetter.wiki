@@ -68,3 +68,7 @@ CREATE TABLE t_users_roles(
 	CONSTRAINT t_users_roles_roles_fkey FOREIGN KEY (role_id) REFERENCES t_roles(id)
 );
 ```
+
+## DML script
+
+## Diagramme de classe
