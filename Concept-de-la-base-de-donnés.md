@@ -11,6 +11,22 @@ ENTITY : Users
 | Nickname| Text    | 200                | no         | Jenifer                                    |
 | Password | Text    | 255                 | yes         |     $2a$12$Eot6uSrWvDJRj5srcCNUoe.nlqY/UaFrzpUKDv9A6jo2RWpnsD30e                        |
 
+ENTITY : Activities
+
+| Attribute       | Type    | Length/Precision   | Required    | Example                                 |
+|:---------------:|:-------:|:------------------:|:-----------:|:---------------------------------------:|
+| Activity name| Text    | 200                | yes         | Lire des livres                                 |
+| Description| Text    | 2000                | no         | Lire quelques pages d’un livre                                    |
+| Is positive | Boolean|               | yes         |     True                       |
+
+
+ENTITY : Tracking log
+
+| Attribute       | Type    | Length/Precision   | Required    | Example                                 |
+|:---------------:|:-------:|:------------------:|:-----------:|:---------------------------------------:|
+| Tracked date | Date    | | yes         |  2025-07-16                               |
+| Done| Boolean|               | yes         |     True                       |
+
 
 ENTITY : Roles
 
@@ -27,21 +43,7 @@ ENTITY : Categories
 | Category name| Text    | 200                | yes         | Santé et Bien-être                               |
 
 
-ENTITY : Activities
 
-| Attribute       | Type    | Length/Precision   | Required    | Example                                 |
-|:---------------:|:-------:|:------------------:|:-----------:|:---------------------------------------:|
-| Activity name| Text    | 200                | yes         | Lire des livres                                 |
-| Description| Text    | 2000                | no         | Lire quelques pages d’un livre                                    |
-| Is positive | Boolean|               | yes         |     True                       |
-
-
-ENTITY : Tracking log
-
-| Attribute       | Type    | Length/Precision   | Required    | Example                                 |
-|:---------------:|:-------:|:------------------:|:-----------:|:---------------------------------------:|
-| Tracked date | Date    | | yes         |  2025-07-16                               |
-| Done| Boolean|               | yes         |     True                       |
 
 
 
