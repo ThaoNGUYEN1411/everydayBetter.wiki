@@ -1,5 +1,17 @@
 ## Dictionnaire des données
 Retrouvez toute la documentation sur la conception du projet ici.
+
+DATA DICTIONNARY
+
+ENTITY : Dev-Profils
+
+| Attribute       | Type    | Length/Precision   | Required    | Example                                 |
+|:---------------:|:-------:|:------------------:|:-----------:|:---------------------------------------:|
+| email| Text    | 200                | no         | exemple@gmail.com                                 |
+| nickname| Text    | 200                | no         | Thao NGUYEN                                    |
+| password | Text    | 255                 | yes         |     $2a$12$Eot6uSrWvDJRj5srcCNUoe.nlqY/UaFrzpUKDv9A6jo2RWpnsD30e                        |
+
+
 ## MCD
 ![image](https://github.com/user-attachments/assets/4aaab0fb-8971-4d66-ae55-8c1a8de2f037)
 
