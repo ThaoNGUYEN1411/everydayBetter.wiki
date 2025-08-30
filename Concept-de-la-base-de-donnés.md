@@ -3,13 +3,47 @@ Retrouvez toute la documentation sur la conception du projet ici.
 
 DATA DICTIONNARY
 
-ENTITY : Dev-Profils
+ENTITY : Users
 
 | Attribute       | Type    | Length/Precision   | Required    | Example                                 |
 |:---------------:|:-------:|:------------------:|:-----------:|:---------------------------------------:|
-| email| Text    | 200                | no         | exemple@gmail.com                                 |
-| nickname| Text    | 200                | no         | Thao NGUYEN                                    |
-| password | Text    | 255                 | yes         |     $2a$12$Eot6uSrWvDJRj5srcCNUoe.nlqY/UaFrzpUKDv9A6jo2RWpnsD30e                        |
+| Email| Text    | 200                | yes         | exemple@gmail.com                                 |
+| Nickname| Text    | 200                | no         | Jenifer                                    |
+| Password | Text    | 255                 | yes         |     $2a$12$Eot6uSrWvDJRj5srcCNUoe.nlqY/UaFrzpUKDv9A6jo2RWpnsD30e                        |
+
+
+ENTITY : Roles
+
+| Attribute       | Type    | Length/Precision   | Required    | Example                                 |
+|:---------------:|:-------:|:------------------:|:-----------:|:---------------------------------------:|
+| Role name| Text    | 200                | yes         | ROLE_USER                                |
+| Is default | Boolean|               | yes         |     True                       |
+
+
+ENTITY : Categories
+
+| Attribute       | Type    | Length/Precision   | Required    | Example                                 |
+|:---------------:|:-------:|:------------------:|:-----------:|:---------------------------------------:|
+| Category name| Text    | 200                | yes         | Santé et Bien-être                               |
+
+
+ENTITY : Activities
+
+| Attribute       | Type    | Length/Precision   | Required    | Example                                 |
+|:---------------:|:-------:|:------------------:|:-----------:|:---------------------------------------:|
+| Activity name| Text    | 200                | yes         | Lire des livres                                 |
+| Description| Text    | 2000                | no         | Lire quelques pages d’un livre                                    |
+| Is positive | Boolean|               | yes         |     True                       |
+
+
+ENTITY : Tracking log
+
+| Attribute       | Type    | Length/Precision   | Required    | Example                                 |
+|:---------------:|:-------:|:------------------:|:-----------:|:---------------------------------------:|
+| Tracked date | Date    | | yes         |  2025-07-16                               |
+| Done| Boolean|               | yes         |     True                       |
+
+
 
 
 ## MCD
